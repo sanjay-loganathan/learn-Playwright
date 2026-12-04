@@ -30,7 +30,7 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
-    headless:false,
+    headless: !!process.env.CI,
     viewport:{width:1536, height:912},
     httpCredentials: {
       username: 'admin',
