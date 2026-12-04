@@ -1,0 +1,1494 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: locator.spec.ts >> playwright test
+- Location: tests\locator.spec.ts:4:1
+
+# Error details
+
+```
+Error: locator.waitFor: Error: strict mode violation: getByText('Fruits & Vegetables', { exact: true }) resolved to 2 elements:
+    1) <h3 class="c3Akos cQMfGd cduqO1 cxGlS2">Fruits & Vegetables</h3> aka getByRole('link', { name: 'Fruits & Vegetables Fruits &' })
+    2) <p class="block font-body text-base !font-subtitle">Fruits & Vegetables</p> aka getByTestId('Fruits & Vegetables-footer-link')
+
+Call log:
+  - waiting for getByText('Fruits & Vegetables', { exact: true }) to be visible
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f1e6]:
+  - banner [ref=f1e7]:
+    - generic [ref=f1e8]:
+      - link "Zepto Home" [ref=f1e9] [cursor=pointer]:
+        - /url: /
+      - link "Search for products" [ref=f1e13] [cursor=pointer]:
+        - /url: /search
+        - generic [ref=f1e17]:
+          - generic [ref=f1e18]: Search for
+          - generic: “kurkure”
+      - button "login" [ref=f1e21] [cursor=pointer]
+      - generic [ref=f1e29]:
+        - button "Cart" [ref=f1e31] [cursor=pointer]
+        - tooltip "Your cart is empty" [ref=f1e37]
+  - generic [ref=f1e45]:
+    - button "All" [ref=f1e46] [cursor=pointer]
+    - button "Cafe" [ref=f1e49] [cursor=pointer]
+    - button "Home" [ref=f1e52] [cursor=pointer]
+    - button "Toys" [ref=f1e55] [cursor=pointer]
+    - button "Fresh" [ref=f1e58] [cursor=pointer]
+    - button "Electronics" [ref=f1e61] [cursor=pointer]
+    - button "Mobiles" [ref=f1e64] [cursor=pointer]
+    - button "Beauty" [ref=f1e67] [cursor=pointer]
+    - button "Fashion" [ref=f1e70] [cursor=pointer]
+    - button "Pharmacy" [ref=f1e73] [cursor=pointer]
+  - generic [ref=f1e79]:
+    - link "Paan Corner" [ref=f1e82] [cursor=pointer]:
+      - /url: /cn/paan-corner/cigarettes/cid/cd50825e-baf8-47fe-9abc-ed9556122a9a/scid/5bcbee47-7c83-4279-80f0-7ecc068496df
+      - img "Paan Corner" [ref=f1e84]
+    - generic [ref=f1e85]:
+      - generic [ref=f1e86]:
+        - heading "Shop by Category" [level=1] [ref=f1e87]
+        - link "See All categories" [ref=f1e88] [cursor=pointer]:
+          - /url: /pip/all-categories/9277
+          - generic [ref=f1e89]: See All
+      - generic [ref=f1e92]:
+        - link [ref=f1e94] [cursor=pointer]:
+          - /url: /cn/fruits-vegetables/fruits-vegetables/cid/64374cfe-d06f-4a01-898e-c07c46462c36/scid/e78a8422-5f20-4e4b-9a9f-22a0e53962e3
+          - img "Fruits & Vegetables" [ref=f1e95]
+          - heading "Fruits & Vegetables" [level=3] [ref=f1e96]
+        - link [ref=f1e98] [cursor=pointer]:
+          - /url: /cn/dairy-bread-eggs/dairy-bread-eggs/cid/4b938e02-7bde-4479-bc0a-2b54cb6bd5f5/scid/22964a2b-0439-4236-9950-0d71b532b243
+          - img "Dairy, Bread & Eggs" [ref=f1e99]
+          - heading "Dairy, Bread & Eggs" [level=3] [ref=f1e100]
+        - link [ref=f1e102] [cursor=pointer]:
+          - /url: /cn/atta-rice-oil-dals/atta-rice-oil-dals/cid/2f7190d0-7c40-458b-b450-9a1006db3d95/scid/2b5e863c-9497-46ae-a7e9-85f6ef7380da
+          - img "Atta, Rice, Oil & Dals" [ref=f1e103]
+          - heading "Atta, Rice, Oil & Dals" [level=3] [ref=f1e104]
+        - link [ref=f1e106] [cursor=pointer]:
+          - /url: /cn/meats-fish-eggs/meats-fish-eggs/cid/4654bd8a-fb30-4ee1-ab30-4bf581b6c6e3/scid/95157c69-f03e-48e5-ae2f-d947af34397f
+          - img "Meats, Fish & Eggs" [ref=f1e107]
+          - heading "Meats, Fish & Eggs" [level=3] [ref=f1e108]
+        - link [ref=f1e110] [cursor=pointer]:
+          - /url: /cn/masala-dry-fruits-more/masala-dry-fruits-more/cid/0c2ccf87-e32c-4438-9560-8d9488fc73e0/scid/8b44cef2-1bab-407e-aadd-29254e6778fa
+          - img "Masala, Dry Fruits & More" [ref=f1e111]
+          - heading "Masala, Dry Fruits & More" [level=3] [ref=f1e112]
+        - link [ref=f1e114] [cursor=pointer]:
+          - /url: /cn/breakfast-sauces/breakfast-sauces/cid/f804bccc-c565-4879-b6ab-1b964bb1ed41/scid/c07e4c22-d076-45b0-9c73-92c117956810
+          - img "Breakfast & Sauces" [ref=f1e115]
+          - heading "Breakfast & Sauces" [level=3] [ref=f1e116]
+        - link [ref=f1e118] [cursor=pointer]:
+          - /url: /cn/packaged-food/packaged-food/cid/5736ad99-f589-4d58-a24b-a12222320a37/scid/dbb39a86-256b-4664-81ed-6668418a5436
+          - img "Packaged Food" [ref=f1e119]
+          - heading "Packaged Food" [level=3] [ref=f1e120]
+        - link [ref=f1e122] [cursor=pointer]:
+          - /url: "#"
+          - img "Zepto Cafe" [ref=f1e123]
+          - heading "Zepto Cafe" [level=3] [ref=f1e124]
+        - link [ref=f1e126] [cursor=pointer]:
+          - /url: /cn/tea-coffee-more/tea-coffee-more/cid/d7e98d87-6850-4cf9-a37c-e4fa34ae302c/scid/e6763c2d-0bf3-4332-82e4-0c8df1c94cad
+          - img "Tea, Coffee & More" [ref=f1e127]
+          - heading "Tea, Coffee & More" [level=3] [ref=f1e128]
+        - link [ref=f1e130] [cursor=pointer]:
+          - /url: /cn/ice-creams-more/ice-creams-more/cid/65ee1b69-4e24-45b9-ac84-aace3c0854d8/scid/21c1011a-c677-4007-ac20-abc1542cb89c
+          - img "Ice Creams & More" [ref=f1e131]
+          - heading "Ice Creams & More" [level=3] [ref=f1e132]
+        - link [ref=f1e134] [cursor=pointer]:
+          - /url: /cn/frozen-food/frozen-food/cid/aae1447d-1403-4a5c-a65f-bcb3afb93b5e/scid/dd3fd11a-5ed1-40a9-8e3c-edf3b82e7d32
+          - img "Frozen Food" [ref=f1e135]
+          - heading "Frozen Food" [level=3] [ref=f1e136]
+        - link [ref=f1e138] [cursor=pointer]:
+          - /url: /cn/sweet-cravings/sweet-cravings/cid/adab2f81-7140-4fe9-b8cf-3d809f40e38a/scid/ca984d2d-70b8-464c-b182-41aa328b3d4b
+          - img "Sweet Cravings" [ref=f1e139]
+          - heading "Sweet Cravings" [level=3] [ref=f1e140]
+        - link [ref=f1e142] [cursor=pointer]:
+          - /url: /cn/cold-drinks-juices/cold-drinks-juices/cid/947a72ae-b371-45cb-ad3a-778c05b64399/scid/7dceec53-78f9-4f06-83d7-c8edd9c2f71a
+          - img "Cold Drinks & Juices" [ref=f1e143]
+          - heading "Cold Drinks & Juices" [level=3] [ref=f1e144]
+        - link [ref=f1e146] [cursor=pointer]:
+          - /url: /cn/munchies/munchies/cid/d2c2a144-43cd-43e5-b308-92628fa68596/scid/d648ea7c-18f0-4178-a202-4751811b086b
+          - img "Munchies" [ref=f1e147]
+          - heading "Munchies" [level=3] [ref=f1e148]
+        - link [ref=f1e150] [cursor=pointer]:
+          - /url: /cn/biscuits/biscuits/cid/2552acf2-2f77-4714-adc8-e505de3985db/scid/3a10723e-ba14-4e5c-bdeb-a4dce2c1bec4
+          - img "Biscuits" [ref=f1e151]
+          - heading "Biscuits" [level=3] [ref=f1e152]
+        - link [ref=f1e154] [cursor=pointer]:
+          - /url: /pip/apparel-lifestyle/33402
+          - img "Apparel & Lifestyle" [ref=f1e155]
+          - heading "Apparel & Lifestyle" [level=3] [ref=f1e156]
+        - link [ref=f1e158] [cursor=pointer]:
+          - /url: /pip/jewellery/32366
+          - img "Jewellery" [ref=f1e159]
+          - heading "Jewellery" [level=3] [ref=f1e160]
+        - link [ref=f1e162] [cursor=pointer]:
+          - /url: /pip/beauty-personal-care/35204
+          - img "Beauty & Personal Care" [ref=f1e163]
+          - heading "Beauty & Personal Care" [level=3] [ref=f1e164]
+        - link [ref=f1e166] [cursor=pointer]:
+          - /url: /pip/skincare/35214
+          - img "Skincare" [ref=f1e167]
+          - heading "Skincare" [level=3] [ref=f1e168]
+        - link [ref=f1e170] [cursor=pointer]:
+          - /url: /pip/makeup-beauty/35211
+          - img "Makeup & Beauty" [ref=f1e171]
+          - heading "Makeup & Beauty" [level=3] [ref=f1e172]
+    - generic [ref=f1e173]:
+      - generic [ref=f1e175]:
+        - heading "Laundry Care" [level=4] [ref=f1e176]
+        - button "See All" [ref=f1e177] [cursor=pointer]
+      - generic [ref=f1e183]:
+        - link "Beco Front Load Laundry Detergent Liquid Refill ADD ₹314 ₹349 Beco Front Load Laundry Detergent Liquid Refill 1 pack (2 L)" [ref=f1e185] [cursor=pointer]:
+          - /url: /pn/beco-front-load-laundry-detergent-liquid-refill/pvid/fd35b367-fc49-467d-a092-07458dafa9cf
+          - generic [ref=f1e186]:
+            - generic [ref=f1e188]:
+              - img "Beco Front Load Laundry Detergent Liquid Refill" [ref=f1e189]
+              - button "ADD" [ref=f1e190]
+            - generic [ref=f1e191]:
+              - generic [ref=f1e192]: ₹314
+              - generic [ref=f1e193]: ₹349
+            - generic [ref=f1e194]: Beco Front Load Laundry Detergent Liquid Refill
+            - generic [ref=f1e195]: 1 pack (2 L)
+        - link "Surf Excel Matic Liquid Detergent 5 kg for Top Load | Removes tough Stains in 1st wash ADD ₹689 ₹810 Surf Excel Matic Liquid Detergent 5 kg for Top Load | Removes tough Stains in 1st wash 1 pack (5 kg)" [ref=f1e197] [cursor=pointer]:
+          - /url: /pn/surf-excel-matic-liquid-detergent-5-kg-for-top-load-removes-tough-stains-in-1st-wash/pvid/a3e1b947-86b8-4311-ab00-8b47928c8b0a
+          - generic [ref=f1e198]:
+            - generic [ref=f1e200]:
+              - img "Surf Excel Matic Liquid Detergent 5 kg for Top Load | Removes tough Stains in 1st wash" [ref=f1e201]
+              - button "ADD" [ref=f1e202]
+            - generic [ref=f1e203]:
+              - generic [ref=f1e204]: ₹689
+              - generic [ref=f1e205]: ₹810
+            - generic [ref=f1e206]: Surf Excel Matic Liquid Detergent 5 kg for Top Load | Removes tough Stains in 1st wash
+            - generic [ref=f1e207]: 1 pack (5 kg)
+        - link "Morelight Detergent Liquid | Pouch ADD ₹429 ₹640 Morelight Detergent Liquid | Pouch 1 pack (5 kg)" [ref=f1e209] [cursor=pointer]:
+          - /url: /pn/morelight-detergent-liquid-pouch/pvid/ce7887ce-3fd7-46c3-8173-b2dbe363f43b
+          - generic [ref=f1e210]:
+            - generic [ref=f1e212]:
+              - img "Morelight Detergent Liquid | Pouch" [ref=f1e213]
+              - button "ADD" [ref=f1e214]
+            - generic [ref=f1e215]:
+              - generic [ref=f1e216]: ₹429
+              - generic [ref=f1e217]: ₹640
+            - generic [ref=f1e218]: Morelight Detergent Liquid | Pouch
+            - generic [ref=f1e219]: 1 pack (5 kg)
+        - link "Beco Top Load Laundry Detergent Liquid Refill ADD ₹269 ₹299 Beco Top Load Laundry Detergent Liquid Refill 1 pack (2 L)" [ref=f1e221] [cursor=pointer]:
+          - /url: /pn/beco-top-load-laundry-detergent-liquid-refill/pvid/5ee43d3f-600c-43a1-86fc-2a69dc00d853
+          - generic [ref=f1e222]:
+            - generic [ref=f1e224]:
+              - img "Beco Top Load Laundry Detergent Liquid Refill" [ref=f1e225]
+              - button "ADD" [ref=f1e226]
+            - generic [ref=f1e227]:
+              - generic [ref=f1e228]: ₹269
+              - generic [ref=f1e229]: ₹299
+            - generic [ref=f1e230]: Beco Top Load Laundry Detergent Liquid Refill
+            - generic [ref=f1e231]: 1 pack (2 L)
+        - link "Ariel Power Gel Liquid Detergent for Front load washing machine ADD ₹374 ₹429 Ariel Power Gel Liquid Detergent for Front load washing machine 1 pack (2 kg)" [ref=f1e233] [cursor=pointer]:
+          - /url: /pn/ariel-power-gel-liquid-detergent-for-front-load-washing-machine/pvid/0e814e6d-acc0-4687-b4ba-dc7ab0e9f56c
+          - generic [ref=f1e234]:
+            - generic [ref=f1e236]:
+              - img "Ariel Power Gel Liquid Detergent for Front load washing machine" [ref=f1e237]
+              - button "ADD" [ref=f1e238]
+            - generic [ref=f1e239]:
+              - generic [ref=f1e240]: ₹374
+              - generic [ref=f1e241]: ₹429
+            - generic [ref=f1e242]: Ariel Power Gel Liquid Detergent for Front load washing machine
+            - generic [ref=f1e243]: 1 pack (2 kg)
+        - link "Surf Excel Easy Wash Detergent Powder ADD ₹245 ₹250 Surf Excel Easy Wash Detergent Powder 1 pack (1.5 kg)" [ref=f1e245] [cursor=pointer]:
+          - /url: /pn/surf-excel-easy-wash-detergent-powder/pvid/4c2fc8ec-dfde-49db-9031-8f8795898919
+          - generic [ref=f1e246]:
+            - generic [ref=f1e248]:
+              - img "Surf Excel Easy Wash Detergent Powder" [ref=f1e249]
+              - button "ADD" [ref=f1e250]
+            - generic [ref=f1e251]:
+              - generic [ref=f1e252]: ₹245
+              - generic [ref=f1e253]: ₹250
+            - generic [ref=f1e254]: Surf Excel Easy Wash Detergent Powder
+            - generic [ref=f1e255]: 1 pack (1.5 kg)
+        - link "Ariel Power Gel Liquid Detergent for Top load washing machine ADD ₹314 ₹365 Ariel Power Gel Liquid Detergent for Top load washing machine 1 pack (2 kg)" [ref=f1e257] [cursor=pointer]:
+          - /url: /pn/ariel-power-gel-liquid-detergent-for-top-load-washing-machine/pvid/cb1a2e96-51b9-41d7-bd71-ac4726cc9beb
+          - generic [ref=f1e258]:
+            - generic [ref=f1e260]:
+              - img "Ariel Power Gel Liquid Detergent for Top load washing machine" [ref=f1e261]
+              - button "ADD" [ref=f1e262]
+            - generic [ref=f1e263]:
+              - generic [ref=f1e264]: ₹314
+              - generic [ref=f1e265]: ₹365
+            - generic [ref=f1e266]: Ariel Power Gel Liquid Detergent for Top load washing machine
+            - generic [ref=f1e267]: 1 pack (2 kg)
+        - link "Henko Matic Front Load Detergent Powder ADD ₹375 ₹600 Henko Matic Front Load Detergent Powder 1 pack (2 kg)" [ref=f1e269] [cursor=pointer]:
+          - /url: /pn/henko-matic-front-load-detergent-powder/pvid/2cdea2f4-13b0-476a-be2d-abc6a2233ee5
+          - generic [ref=f1e270]:
+            - generic [ref=f1e272]:
+              - img "Henko Matic Front Load Detergent Powder" [ref=f1e273]
+              - button "ADD" [ref=f1e274]
+            - generic [ref=f1e275]:
+              - generic [ref=f1e276]: ₹375
+              - generic [ref=f1e277]: ₹600
+            - generic [ref=f1e278]: Henko Matic Front Load Detergent Powder
+            - generic [ref=f1e279]: 1 pack (2 kg)
+        - link "Godrej Genteel Matic Top Load Detergent Liquid Pouch ADD ₹320 ₹340 Godrej Genteel Matic Top Load Detergent Liquid Pouch 1 pack (2 kg)" [ref=f1e281] [cursor=pointer]:
+          - /url: /pn/godrej-genteel-matic-top-load-detergent-liquid-pouch/pvid/d74313c0-0501-447d-b1f5-d49ba10c59f6
+          - generic [ref=f1e282]:
+            - generic [ref=f1e284]:
+              - img "Godrej Genteel Matic Top Load Detergent Liquid Pouch" [ref=f1e285]
+              - button "ADD" [ref=f1e286]
+            - generic [ref=f1e287]:
+              - generic [ref=f1e288]: ₹320
+              - generic [ref=f1e289]: ₹340
+            - generic [ref=f1e290]: Godrej Genteel Matic Top Load Detergent Liquid Pouch
+            - generic [ref=f1e291]: 1 pack (2 kg)
+        - link "Rin Matic Front Load Detergent Liquid | Pouch ADD ₹265 ₹300 Rin Matic Front Load Detergent Liquid | Pouch 1 pack (2 kg)" [ref=f1e293] [cursor=pointer]:
+          - /url: /pn/rin-matic-front-load-detergent-liquid-pouch/pvid/8242d874-9007-41c5-9311-6464c02c97b6
+          - generic [ref=f1e294]:
+            - generic [ref=f1e296]:
+              - img "Rin Matic Front Load Detergent Liquid | Pouch" [ref=f1e297]
+              - button "ADD" [ref=f1e298]
+            - generic [ref=f1e299]:
+              - generic [ref=f1e300]: ₹265
+              - generic [ref=f1e301]: ₹300
+            - generic [ref=f1e302]: Rin Matic Front Load Detergent Liquid | Pouch
+            - generic [ref=f1e303]: 1 pack (2 kg)
+    - generic [ref=f1e304]:
+      - generic [ref=f1e306]:
+        - heading "Cleaning Essentials" [level=4] [ref=f1e307]
+        - button "See All" [ref=f1e308] [cursor=pointer]
+      - generic [ref=f1e314]:
+        - link "Happi Planet Kitchen Cleaner Spray | Suitable for Stoves, Chimneys, Appliances & Cabinets ADD ₹199 ₹299 Happi Planet Kitchen Cleaner Spray | Suitable for Stoves, Chimneys, Appliances & Cabinets 1 pc (500 ml)" [ref=f1e316] [cursor=pointer]:
+          - /url: /pn/happi-planet-kitchen-cleaner-spray-suitable-for-stoves-chimneys-appliances-cabinets/pvid/15a882fb-7819-4c00-af15-2f3d320d27a2
+          - generic [ref=f1e317]:
+            - generic [ref=f1e319]:
+              - img "Happi Planet Kitchen Cleaner Spray | Suitable for Stoves, Chimneys, Appliances & Cabinets" [ref=f1e320]
+              - button "ADD" [ref=f1e321]
+            - generic [ref=f1e322]:
+              - generic [ref=f1e323]: ₹199
+              - generic [ref=f1e324]: ₹299
+            - generic [ref=f1e325]: Happi Planet Kitchen Cleaner Spray | Suitable for Stoves, Chimneys, Appliances & Cabinets
+            - generic [ref=f1e326]: 1 pc (500 ml)
+        - link "BAY6 Toilet Cleaner Sparkling Clean Disinfectant ADD ₹79 ₹230 BAY6 Toilet Cleaner Sparkling Clean Disinfectant 1 pc (1 L)" [ref=f1e328] [cursor=pointer]:
+          - /url: /pn/bay6-toilet-cleaner-sparkling-clean-disinfectant/pvid/139772fe-48fe-4862-af7b-5e25820bf1bf
+          - generic [ref=f1e329]:
+            - generic [ref=f1e331]:
+              - img "BAY6 Toilet Cleaner Sparkling Clean Disinfectant" [ref=f1e332]
+              - button "ADD" [ref=f1e333]
+            - generic [ref=f1e334]:
+              - generic [ref=f1e335]: ₹79
+              - generic [ref=f1e336]: ₹230
+            - generic [ref=f1e337]: BAY6 Toilet Cleaner Sparkling Clean Disinfectant
+            - generic [ref=f1e338]: 1 pc (1 L)
+        - link "Mr. Muscle Kitchen Cleaner Spray, Fresh Lemon ADD ₹209 ₹249 Mr. Muscle Kitchen Cleaner Spray, Fresh Lemon 1 pc (450 ml)" [ref=f1e340] [cursor=pointer]:
+          - /url: /pn/mr-muscle-kitchen-cleaner-spray-fresh-lemon/pvid/2ab6d6a6-e042-4020-a115-ea31d521b60c
+          - generic [ref=f1e341]:
+            - generic [ref=f1e343]:
+              - img "Mr. Muscle Kitchen Cleaner Spray, Fresh Lemon" [ref=f1e344]
+              - button "ADD" [ref=f1e345]
+            - generic [ref=f1e346]:
+              - generic [ref=f1e347]: ₹209
+              - generic [ref=f1e348]: ₹249
+            - generic [ref=f1e349]: Mr. Muscle Kitchen Cleaner Spray, Fresh Lemon
+            - generic [ref=f1e350]: 1 pc (450 ml)
+        - link "Lizol Kitchen Cleaner & Degreaser Spray ADD ₹198 ₹225 Lizol Kitchen Cleaner & Degreaser Spray 1 pc (450 ml)" [ref=f1e352] [cursor=pointer]:
+          - /url: /pn/lizol-kitchen-cleaner-degreaser-spray/pvid/6fd23add-c793-4e4b-b671-35ec637117f1
+          - generic [ref=f1e353]:
+            - generic [ref=f1e355]:
+              - img "Lizol Kitchen Cleaner & Degreaser Spray" [ref=f1e356]
+              - button "ADD" [ref=f1e357]
+            - generic [ref=f1e358]:
+              - generic [ref=f1e359]: ₹198
+              - generic [ref=f1e360]: ₹225
+            - generic [ref=f1e361]: Lizol Kitchen Cleaner & Degreaser Spray
+            - generic [ref=f1e362]: 1 pc (450 ml)
+        - link "Harpic Original Toilet Cleaner Liquid ADD ₹208 ₹245 Harpic Original Toilet Cleaner Liquid 1 pc (1 L)" [ref=f1e364] [cursor=pointer]:
+          - /url: /pn/harpic-original-toilet-cleaner-liquid/pvid/eeaca88a-748e-4480-ad38-2cc3ae134fa4
+          - generic [ref=f1e365]:
+            - generic [ref=f1e367]:
+              - img "Harpic Original Toilet Cleaner Liquid" [ref=f1e368]
+              - button "ADD" [ref=f1e369]
+            - generic [ref=f1e370]:
+              - generic [ref=f1e371]: ₹208
+              - generic [ref=f1e372]: ₹245
+            - generic [ref=f1e373]: Harpic Original Toilet Cleaner Liquid
+            - generic [ref=f1e374]: 1 pc (1 L)
+        - link "Urbanwipe Kitchen Cleaning Spray ADD ₹199 ₹299 Urbanwipe Kitchen Cleaning Spray 1 pc (500 ml)" [ref=f1e376] [cursor=pointer]:
+          - /url: /pn/urbanwipe-kitchen-cleaning-spray/pvid/df009350-2c06-4625-a82c-431e7d586e23
+          - generic [ref=f1e377]:
+            - generic [ref=f1e379]:
+              - img "Urbanwipe Kitchen Cleaning Spray" [ref=f1e380]
+              - button "ADD" [ref=f1e381]
+            - generic [ref=f1e382]:
+              - generic [ref=f1e383]: ₹199
+              - generic [ref=f1e384]: ₹299
+            - generic [ref=f1e385]: Urbanwipe Kitchen Cleaning Spray
+            - generic [ref=f1e386]: 1 pc (500 ml)
+        - link "Cif Perfect Finish Oven & Grill Kitchen Cleaning Spray | 100% Tough Grease Removal ADD ₹279 ₹375 Cif Perfect Finish Oven & Grill Kitchen Cleaning Spray | 100% Tough Grease Removal 1 pc (435 ml)" [ref=f1e388] [cursor=pointer]:
+          - /url: /pn/cif-perfect-finish-oven-grill-kitchen-cleaning-spray-100-tough-grease-removal/pvid/91893b5b-e5e6-41e7-8f32-83ee7ddbb263
+          - generic [ref=f1e389]:
+            - generic [ref=f1e391]:
+              - img "Cif Perfect Finish Oven & Grill Kitchen Cleaning Spray | 100% Tough Grease Removal" [ref=f1e392]
+              - button "ADD" [ref=f1e393]
+            - generic [ref=f1e394]:
+              - generic [ref=f1e395]: ₹279
+              - generic [ref=f1e396]: ₹375
+            - generic [ref=f1e397]: Cif Perfect Finish Oven & Grill Kitchen Cleaning Spray | 100% Tough Grease Removal
+            - generic [ref=f1e398]: 1 pc (435 ml)
+        - link "Ezee Everyday Ultra Clean Bathroom Floor Cleaner - Removes Bathroom Stains ADD ₹124 ₹200 Ezee Everyday Ultra Clean Bathroom Floor Cleaner - Removes Bathroom Stains 1 pack (1 L )" [ref=f1e400] [cursor=pointer]:
+          - /url: /pn/ezee-everyday-ultra-clean-bathroom-floor-cleaner-removes-bathroom-stains/pvid/bed75ef4-cb12-4b3c-8e30-ca53ea91e2b2
+          - generic [ref=f1e401]:
+            - generic [ref=f1e403]:
+              - img "Ezee Everyday Ultra Clean Bathroom Floor Cleaner - Removes Bathroom Stains" [ref=f1e404]
+              - button "ADD" [ref=f1e405]
+            - generic [ref=f1e406]:
+              - generic [ref=f1e407]: ₹124
+              - generic [ref=f1e408]: ₹200
+            - generic [ref=f1e409]: Ezee Everyday Ultra Clean Bathroom Floor Cleaner - Removes Bathroom Stains
+            - generic [ref=f1e410]: 1 pack (1 L )
+        - link "BAY6 White Phenyl Tough Dirt Removal Germ Fighter ADD ₹169 ₹360 BAY6 White Phenyl Tough Dirt Removal Germ Fighter 1 pc (5 L)" [ref=f1e412] [cursor=pointer]:
+          - /url: /pn/bay6-white-phenyl-tough-dirt-removal-germ-fighter/pvid/84d1143d-9708-4755-a718-34b3f18bc2ce
+          - generic [ref=f1e413]:
+            - generic [ref=f1e415]:
+              - img "BAY6 White Phenyl Tough Dirt Removal Germ Fighter" [ref=f1e416]
+              - button "ADD" [ref=f1e417]
+            - generic [ref=f1e418]:
+              - generic [ref=f1e419]: ₹169
+              - generic [ref=f1e420]: ₹360
+            - generic [ref=f1e421]: BAY6 White Phenyl Tough Dirt Removal Germ Fighter
+            - generic [ref=f1e422]: 1 pc (5 L)
+        - link "Harpic Lemon Bathroom Cleaner Liquid | Removes Bathroom Stains ADD ₹198 ₹230 Harpic Lemon Bathroom Cleaner Liquid | Removes Bathroom Stains 1 pc (1 L)" [ref=f1e424] [cursor=pointer]:
+          - /url: /pn/harpic-lemon-bathroom-cleaner-liquid-removes-bathroom-stains/pvid/96c60b09-1afa-4060-819b-ad8b585f43f7
+          - generic [ref=f1e425]:
+            - generic [ref=f1e427]:
+              - img "Harpic Lemon Bathroom Cleaner Liquid | Removes Bathroom Stains" [ref=f1e428]
+              - button "ADD" [ref=f1e429]
+            - generic [ref=f1e430]:
+              - generic [ref=f1e431]: ₹198
+              - generic [ref=f1e432]: ₹230
+            - generic [ref=f1e433]: Harpic Lemon Bathroom Cleaner Liquid | Removes Bathroom Stains
+            - generic [ref=f1e434]: 1 pc (1 L)
+    - generic [ref=f1e435]:
+      - generic [ref=f1e437]:
+        - heading "Rice" [level=4] [ref=f1e438]
+        - button "See All" [ref=f1e439] [cursor=pointer]
+      - generic [ref=f1e445]:
+        - link "BestValue Sona Masoori Raw Rice ADD ₹85 ₹100 BestValue Sona Masoori Raw Rice 1 pack (1 kg)" [ref=f1e447] [cursor=pointer]:
+          - /url: /pn/bestvalue-sona-masoori-raw-rice/pvid/638b44d5-ffcd-49f0-a524-634d48c8ddd6
+          - generic [ref=f1e448]:
+            - generic [ref=f1e450]:
+              - img "BestValue Sona Masoori Raw Rice" [ref=f1e451]
+              - button "ADD" [ref=f1e452]
+            - generic [ref=f1e453]:
+              - generic [ref=f1e454]: ₹85
+              - generic [ref=f1e455]: ₹100
+            - generic [ref=f1e456]: BestValue Sona Masoori Raw Rice
+            - generic [ref=f1e457]: 1 pack (1 kg)
+        - link "Daily Good Sona Masoori Raw Rice ADD ₹100 Daily Good Sona Masoori Raw Rice 1 pack (1 kg)" [ref=f1e459] [cursor=pointer]:
+          - /url: /pn/daily-good-sona-masoori-raw-rice/pvid/bfe98cad-c52c-4c3f-9f99-ee9f0f71118f
+          - generic [ref=f1e460]:
+            - generic [ref=f1e462]:
+              - img "Daily Good Sona Masoori Raw Rice" [ref=f1e463]
+              - button "ADD" [ref=f1e464]
+            - generic [ref=f1e465]: ₹100
+            - generic [ref=f1e467]: Daily Good Sona Masoori Raw Rice
+            - generic [ref=f1e468]: 1 pack (1 kg)
+        - link "GTS Original Kolam Rice ADD ₹602 ₹625 GTS Original Kolam Rice 1 pack (5 kg)" [ref=f1e470] [cursor=pointer]:
+          - /url: /pn/gts-original-kolam-rice/pvid/e48a9dce-f3bb-469f-939e-272eb64752a3
+          - generic [ref=f1e471]:
+            - generic [ref=f1e473]:
+              - img "GTS Original Kolam Rice" [ref=f1e474]
+              - button "ADD" [ref=f1e475]
+            - generic [ref=f1e476]:
+              - generic [ref=f1e477]: ₹602
+              - generic [ref=f1e478]: ₹625
+            - generic [ref=f1e479]: GTS Original Kolam Rice
+            - generic [ref=f1e480]: 1 pack (5 kg)
+        - link "Town Grocer Sortex Cleaned Wheat ADD ₹73 ₹90 Town Grocer Sortex Cleaned Wheat 1 pack (1 kg)" [ref=f1e482] [cursor=pointer]:
+          - /url: /pn/town-grocer-sortex-cleaned-wheat/pvid/2f369131-24d0-49f8-98aa-0b10529f96e1
+          - generic [ref=f1e483]:
+            - generic [ref=f1e485]:
+              - img "Town Grocer Sortex Cleaned Wheat" [ref=f1e486]
+              - button "ADD" [ref=f1e487]
+            - generic [ref=f1e488]:
+              - generic [ref=f1e489]: ₹73
+              - generic [ref=f1e490]: ₹90
+            - generic [ref=f1e491]: Town Grocer Sortex Cleaned Wheat
+            - generic [ref=f1e492]: 1 pack (1 kg)
+        - link "Tata Sampann High in Fibre Poha ADD ₹94 ₹117 Tata Sampann High in Fibre Poha 1 pack (1 kg)" [ref=f1e494] [cursor=pointer]:
+          - /url: /pn/tata-sampann-high-in-fibre-poha/pvid/47402841-10fa-4cdf-9b7c-faa20e39573f
+          - generic [ref=f1e495]:
+            - generic [ref=f1e497]:
+              - img "Tata Sampann High in Fibre Poha" [ref=f1e498]
+              - button "ADD" [ref=f1e499]
+            - generic [ref=f1e500]:
+              - generic [ref=f1e501]: ₹94
+              - generic [ref=f1e502]: ₹117
+            - generic [ref=f1e503]: Tata Sampann High in Fibre Poha
+            - generic [ref=f1e504]: 1 pack (1 kg)
+        - link "Daily Good Idli Rice ADD ₹72 ₹100 Daily Good Idli Rice 1 pack (1 kg)" [ref=f1e506] [cursor=pointer]:
+          - /url: /pn/daily-good-idli-rice/pvid/281ccc3f-918e-4478-b43f-cb2fb766d1c1
+          - generic [ref=f1e507]:
+            - generic [ref=f1e509]:
+              - img "Daily Good Idli Rice" [ref=f1e510]
+              - button "ADD" [ref=f1e511]
+            - generic [ref=f1e512]:
+              - generic [ref=f1e513]: ₹72
+              - generic [ref=f1e514]: ₹100
+            - generic [ref=f1e515]: Daily Good Idli Rice
+            - generic [ref=f1e516]: 1 pack (1 kg)
+        - link "India Gate Dubar Basmati Rice | Long Slender Grains ADD ₹140 ₹175 India Gate Dubar Basmati Rice | Long Slender Grains 1 pack (1 kg)" [ref=f1e518] [cursor=pointer]:
+          - /url: /pn/india-gate-dubar-basmati-rice-long-slender-grains/pvid/ca22643f-69a5-4e44-88ca-0a13ec97f149
+          - generic [ref=f1e519]:
+            - generic [ref=f1e521]:
+              - img "India Gate Dubar Basmati Rice | Long Slender Grains" [ref=f1e522]
+              - button "ADD" [ref=f1e523]
+            - generic [ref=f1e524]:
+              - generic [ref=f1e525]: ₹140
+              - generic [ref=f1e526]: ₹175
+            - generic [ref=f1e527]: India Gate Dubar Basmati Rice | Long Slender Grains
+            - generic [ref=f1e528]: 1 pack (1 kg)
+        - link "Daily Good Ragi / Finger Millet ADD ₹75 ₹115 Daily Good Ragi / Finger Millet 1 pack (1 kg)" [ref=f1e530] [cursor=pointer]:
+          - /url: /pn/daily-good-ragi-finger-millet/pvid/4986080e-05b8-4e42-b796-61fe5363f823
+          - generic [ref=f1e531]:
+            - generic [ref=f1e533]:
+              - img "Daily Good Ragi / Finger Millet" [ref=f1e534]
+              - button "ADD" [ref=f1e535]
+            - generic [ref=f1e536]:
+              - generic [ref=f1e537]: ₹75
+              - generic [ref=f1e538]: ₹115
+            - generic [ref=f1e539]: Daily Good Ragi / Finger Millet
+            - generic [ref=f1e540]: 1 pack (1 kg)
+        - link "Daily Good Medium Poha | Avalakki | Indori Poha ADD ₹79 ₹120 Daily Good Medium Poha | Avalakki | Indori Poha 1 pack (1 kg)" [ref=f1e542] [cursor=pointer]:
+          - /url: /pn/daily-good-medium-poha-avalakki-indori-poha/pvid/3d7d4f08-89f6-464d-8a45-2c1bf28a7227
+          - generic [ref=f1e543]:
+            - generic [ref=f1e545]:
+              - img "Daily Good Medium Poha | Avalakki | Indori Poha" [ref=f1e546]
+              - button "ADD" [ref=f1e547]
+            - generic [ref=f1e548]:
+              - generic [ref=f1e549]: ₹79
+              - generic [ref=f1e550]: ₹120
+            - generic [ref=f1e551]: Daily Good Medium Poha | Avalakki | Indori Poha
+            - generic [ref=f1e552]: 1 pack (1 kg)
+        - link "India Gate Everyday Basmati Rice | Fluffy Medium Grains ADD ₹95 ₹107 India Gate Everyday Basmati Rice | Fluffy Medium Grains 1 pack (1 kg)" [ref=f1e554] [cursor=pointer]:
+          - /url: /pn/india-gate-everyday-basmati-rice-fluffy-medium-grains/pvid/392eccaa-a314-4ef2-a681-f6be6b193681
+          - generic [ref=f1e555]:
+            - generic [ref=f1e557]:
+              - img "India Gate Everyday Basmati Rice | Fluffy Medium Grains" [ref=f1e558]
+              - button "ADD" [ref=f1e559]
+            - generic [ref=f1e560]:
+              - generic [ref=f1e561]: ₹95
+              - generic [ref=f1e562]: ₹107
+            - generic [ref=f1e563]: India Gate Everyday Basmati Rice | Fluffy Medium Grains
+            - generic [ref=f1e564]: 1 pack (1 kg)
+  - contentinfo [ref=f1e566]:
+    - generic [ref=f1e567]:
+      - generic [ref=f1e570]:
+        - heading "Trending Searches" [level=3] [ref=f1e571]
+        - generic [ref=f1e572]:
+          - generic [ref=f1e573]:
+            - heading "Categories" [level=4] [ref=f1e574]
+            - generic [ref=f1e575]: ":"
+            - list [ref=f1e576]:
+              - listitem [ref=f1e577]:
+                - link "Ice Creams" [ref=f1e578] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/ice-creams-more/ice-creams/cid/c5550221-3ad4-40e4-a14f-5275cef37781/scid/03ec68f8-13cf-4eed-b72c-9de5fb0d0b62
+                - text: "|"
+              - listitem [ref=f1e579]:
+                - link "Sunscreen" [ref=f1e580] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/skincare/sunscreen/cid/832a6b8e-db10-42a6-b892-d745853da2e9/scid/cca08a53-6a68-4fbf-b882-d2d7fb076261
+                - text: "|"
+              - listitem [ref=f1e581]:
+                - link "Ice Cream Cake" [ref=f1e582] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/ice-creams-more/icream-cakes/cid/5c6e61c4-15a2-41ec-a986-553f83f37a7d/scid/ded4ffe6-0bce-4a42-98d2-3064c760d093
+                - text: "|"
+              - listitem [ref=f1e583]:
+                - link "Cold Beverages" [ref=f1e584] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/zepto-cafe/cold-beverages/cid/dfe16918-81b1-49c3-941b-acd557f7c277/scid/3d5cbea7-bbf8-4c22-b1cc-3044d8cdee42
+                - text: "|"
+              - listitem [ref=f1e585]:
+                - link "Oats" [ref=f1e586] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/breakfast-sauces/muesli-oats/cid/f804bccc-c565-4879-b6ab-1b964bb1ed41/scid/dafa5c98-3367-4624-90a4-0a2af6e695c3
+                - text: "|"
+              - listitem [ref=f1e587]:
+                - link "Card and Board Games" [ref=f1e588] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/toys-sports/card-board-games/cid/fd1438dc-e1a8-49f9-87a3-2645a613ceeb/scid/18ba4052-e951-4d8f-917b-8827f9e47398
+                - text: "|"
+              - listitem [ref=f1e589]:
+                - link "Baby Shampoo" [ref=f1e590] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/baby-care/baby-bath/cid/0118c4f5-750c-4929-a734-b4ef454e265b/scid/656132b1-c0cd-44ae-afb2-62d3fe3d70fd
+                - text: "|"
+              - listitem [ref=f1e591]:
+                - link "Yoga Mats" [ref=f1e592] [cursor=pointer]:
+                  - /url: https://www.zepto.com/buy-yoga-mat
+                - text: "|"
+              - listitem [ref=f1e593]:
+                - link "Crackers Shop" [ref=f1e594] [cursor=pointer]:
+                  - /url: /cn/biscuits/crackers/cid/2552acf2-2f77-4714-adc8-e505de3985db/scid/9fbe608d-c5b9-4ade-b1cb-09eb1a493bb0
+                - text: "|"
+              - listitem [ref=f1e595]:
+                - link "Rice" [ref=f1e596] [cursor=pointer]:
+                  - /url: /cn/atta-rice-oil-dals/rice/cid/2f7190d0-7c40-458b-b450-9a1006db3d95/scid/9798b797-0db0-4b04-b198-31b0a5849318
+                - text: "|"
+              - listitem [ref=f1e597]:
+                - link "Tripod Stand" [ref=f1e598] [cursor=pointer]:
+                  - /url: /cn/mobile-accessories/tripod-stand/cid/437f6a5e-521b-4877-89fe-5327572dbba1/scid/03e67e14-29a1-4975-88d3-0d25febc6510
+                - text: "|"
+              - listitem [ref=f1e599]:
+                - link "Badam" [ref=f1e600] [cursor=pointer]:
+                  - /url: /cn/dry-fruits/almonds/cid/1cf885c5-3f03-4a3b-8bfb-0663deb9a0f3/scid/e26dbef4-df83-4d8d-a0dc-d8e56deae927
+                - text: "|"
+              - listitem [ref=f1e601]:
+                - link "Ghee" [ref=f1e602] [cursor=pointer]:
+                  - /url: /cn/atta-rice-oil-dals/ghee/cid/2f7190d0-7c40-458b-b450-9a1006db3d95/scid/56c015a7-b283-4e7a-b3ba-0f76f4f181dc
+                - text: "|"
+              - listitem [ref=f1e603]:
+                - link "Cooking Oil" [ref=f1e604] [cursor=pointer]:
+                  - /url: /cn/atta-rice-oil-dals/oil/cid/2f7190d0-7c40-458b-b450-9a1006db3d95/scid/2b5e863c-9497-46ae-a7e9-85f6ef7380da
+                - text: "|"
+              - listitem [ref=f1e605]:
+                - link "Condom" [ref=f1e606] [cursor=pointer]:
+                  - /url: /cn/sexual-wellness/condoms/cid/9f97a020-1ac4-4e89-88f3-0d298a8619c5/scid/a95853af-bbd6-4ac1-8967-6735988edd77
+                - text: "|"
+              - listitem [ref=f1e607]:
+                - link "Salmon Fish" [ref=f1e608] [cursor=pointer]:
+                  - /url: /cn/meats-fish-eggs/fish-sea-food/cid/4654bd8a-fb30-4ee1-ab30-4bf581b6c6e3/scid/c41382e7-5331-4116-ab96-8cf25af8eab9
+          - generic [ref=f1e609]:
+            - heading "Products" [level=4] [ref=f1e610]
+            - generic [ref=f1e611]: ":"
+            - list [ref=f1e612]:
+              - listitem [ref=f1e613]:
+                - link "OnePlus 13R" [ref=f1e614] [cursor=pointer]:
+                  - /url: https://www.zepto.com/pn/oneplus-13r-12gb-256gb-astral-trail/pvid/043d54ac-545c-4f73-91ce-f0d171462570
+                - text: "|"
+              - listitem [ref=f1e615]:
+                - link "Wellcore Creatine Tango" [ref=f1e616] [cursor=pointer]:
+                  - /url: https://www.zepto.com/pn/wellcore-micronised-tropical-tango-creatine-monohydrate-33-servings/pvid/aad60fd4-b197-4a5a-a407-70700a95a704
+                - text: "|"
+              - listitem [ref=f1e617]:
+                - link "Nothing Phone 3a Lite" [ref=f1e618] [cursor=pointer]:
+                  - /url: https://www.zepto.com/pn/nothing-phone-3a-lite-black-128gb-8gb-ram/pvid/cc210219-9dab-4cd6-910f-4ba658c6048e
+                - text: "|"
+              - listitem [ref=f1e619]:
+                - link "Litchi" [ref=f1e620] [cursor=pointer]:
+                  - /url: https://www.zepto.com/pn/litchi-muzaffarpur-without-stems-leaves/pvid/0f17b797-0faf-4fbb-bc04-8681b42f955b
+                - text: "|"
+              - listitem [ref=f1e621]:
+                - link "iPhone cover" [ref=f1e622] [cursor=pointer]:
+                  - /url: https://www.zepto.com/cn/electronics-appliances/mobile-accessories/cid/966dc8a0-8f21-420e-a897-8dd70b4228f6/scid/5a14eb17-b896-4a5c-b4ae-b3d7f4d61acd
+                - text: "|"
+              - listitem [ref=f1e623]:
+                - link "Coconut Water" [ref=f1e624] [cursor=pointer]:
+                  - /url: https://www.zepto.com/pn/tender-coconut/pvid/b9fbf0e7-de2d-4a89-ae74-b12a7c0ab236
+                - text: "|"
+              - listitem [ref=f1e625]:
+                - link "Diet Coke" [ref=f1e626] [cursor=pointer]:
+                  - /url: https://www.zepto.com/pn/coca-cola-diet-coke-soft-drink-can-low-calorie-fizzy/pvid/26d064b9-25df-44a4-811b-cba9146cfd3b
+                - text: "|"
+              - listitem [ref=f1e627]:
+                - link "Hocco Aamchi Ice Cream" [ref=f1e628] [cursor=pointer]:
+                  - /url: https://www.zepto.com/pn/hocco-ice-creams-aamchi/pvid/edd72d26-4c02-4491-90ad-5d27003888cd
+                - text: "|"
+              - listitem [ref=f1e629]:
+                - link "Iphone 18 Pro" [ref=f1e630] [cursor=pointer]:
+                  - /url: /pn/iphone-18-pro-5g-256-gb-burgundy/pvid/144280e0-4470-417d-8006-430862792f74
+                - text: "|"
+              - listitem [ref=f1e631]:
+                - link "Iphone 15" [ref=f1e632] [cursor=pointer]:
+                  - /url: /pn/apple-iphone-15-256gb-black/pvid/a44214be-28d6-4c49-bde0-9c668f493868
+                - text: "|"
+              - listitem [ref=f1e633]:
+                - link "Vivo T4x" [ref=f1e634] [cursor=pointer]:
+                  - /url: /pn/vivo-t4x-5g-6128gb-pronto-purple/pvid/90ac5e2f-3e05-4848-9d1b-8d02a64705d6
+                - text: "|"
+              - listitem [ref=f1e635]:
+                - link "Iphone 17 Pro Max" [ref=f1e636] [cursor=pointer]:
+                  - /url: /pn/apple-iphone-17-pro-max-256-gb-silver/pvid/c782c456-192d-4082-b559-9389c034853c
+                - text: "|"
+              - listitem [ref=f1e637]:
+                - link "Motorola Edge 60 Fusion" [ref=f1e638] [cursor=pointer]:
+                  - /url: /pn/motorola-edge-60-fusion-12-gb-ram-256-gb-storage-pantone-zephyr/pvid/26991389-d365-4228-bc07-a8f87fc2a0ba
+                - text: "|"
+              - listitem [ref=f1e639]:
+                - link "Sky Lantern" [ref=f1e640] [cursor=pointer]:
+                  - /url: /pn/sky-lantern-assorted-color/pvid/4d665c39-25b9-4226-b41a-5fddc7a8efbb
+                - text: "|"
+              - listitem [ref=f1e641]:
+                - link "Motorola Edge 70 Fusion" [ref=f1e642] [cursor=pointer]:
+                  - /url: /pn/motorola-edge-70-fusion-smartphone-8-gb-ram-128-gb-storage-678-inch-display-5g-4g-3g-2g-pantone-country-air/pvid/44f2c14c-f162-47f1-aa48-851138febea7
+                - text: "|"
+              - listitem [ref=f1e643]:
+                - link "Alps Goodness Rosemary Water" [ref=f1e644] [cursor=pointer]:
+                  - /url: /pn/alps-goodness-rosemary-water-spray-promotes-hair-growth-reduces-hair-fall/pvid/77fda74c-c507-49d7-a0e0-cd5d16cb17de
+                - text: "|"
+              - listitem [ref=f1e645]:
+                - link "Ibugesic Plus" [ref=f1e646] [cursor=pointer]:
+                  - /url: /pn/ibugesic-plus-strawberry-flavour-syrup/pvid/ce92856b-fe19-4268-93bc-4b898f67e8fc
+                - text: "|"
+              - listitem [ref=f1e647]:
+                - link "Lighter" [ref=f1e648] [cursor=pointer]:
+                  - /url: /pn/flik-pocket-lighter-with-adjustable-flame-assorted/pvid/2db0316e-2ec0-49f6-af31-2c6f1130f52e
+          - generic [ref=f1e649]:
+            - heading "Brands" [level=4] [ref=f1e650]
+            - generic [ref=f1e651]: ":"
+            - list [ref=f1e652]:
+              - listitem [ref=f1e653]:
+                - link "Ob & Gob" [ref=f1e654] [cursor=pointer]:
+                  - /url: https://www.zepto.com/brand/ob-gob
+                - text: "|"
+              - listitem [ref=f1e655]:
+                - link "Frido Pillow" [ref=f1e656] [cursor=pointer]:
+                  - /url: https://www.zepto.com/brand/frido
+                - text: "|"
+              - listitem [ref=f1e657]:
+                - link "Dermi Cool" [ref=f1e658] [cursor=pointer]:
+                  - /url: https://www.zepto.com/brand/dermi-cool
+                - text: "|"
+              - listitem [ref=f1e659]:
+                - link "Decathlon" [ref=f1e660] [cursor=pointer]:
+                  - /url: https://www.zepto.com/brand/decathlon
+                - text: "|"
+              - listitem [ref=f1e661]:
+                - link "Miniso" [ref=f1e662] [cursor=pointer]:
+                  - /url: /brand/miniso
+                - text: "|"
+              - listitem [ref=f1e663]:
+                - link "Kinder Joy" [ref=f1e664] [cursor=pointer]:
+                  - /url: /brand/kinder-joy
+                - text: "|"
+              - listitem [ref=f1e665]:
+                - link "Ramraj Cotton" [ref=f1e666] [cursor=pointer]:
+                  - /url: /brand/ramraj-cotton
+                - text: "|"
+              - listitem [ref=f1e667]:
+                - link "Pampers Diapers" [ref=f1e668] [cursor=pointer]:
+                  - /url: /brand/pampers
+                - text: "|"
+              - listitem [ref=f1e669]:
+                - link "Blue Tokai" [ref=f1e670] [cursor=pointer]:
+                  - /url: /brand/blue-tokai
+                - text: "|"
+              - listitem [ref=f1e671]:
+                - link "Staze" [ref=f1e672] [cursor=pointer]:
+                  - /url: /brand/staze
+                - text: "|"
+              - listitem [ref=f1e673]:
+                - link "Choki Choki" [ref=f1e674] [cursor=pointer]:
+                  - /url: /brand/choki-choki
+                - text: "|"
+              - listitem [ref=f1e675]:
+                - link "Hocco Ice Cream" [ref=f1e676] [cursor=pointer]:
+                  - /url: /brand/hocco-ice-creams
+                - text: "|"
+              - listitem [ref=f1e677]:
+                - link "Just Herbs" [ref=f1e678] [cursor=pointer]:
+                  - /url: /brand/justherbs
+                - text: "|"
+              - listitem [ref=f1e679]:
+                - link "Impact Mints" [ref=f1e680] [cursor=pointer]:
+                  - /url: /brand/impact-mint
+        - heading "Popular Searches" [level=3] [ref=f1e681]
+        - generic [ref=f1e682]:
+          - generic [ref=f1e683]:
+            - heading "Trending" [level=4] [ref=f1e684]
+            - generic [ref=f1e685]: ":"
+            - list [ref=f1e686]:
+              - listitem [ref=f1e687]:
+                - link "Iphone 17" [ref=f1e688] [cursor=pointer]:
+                  - /url: /buy-iphone-17
+                - text: "|"
+              - listitem [ref=f1e689]:
+                - link "Iphone 18 Pro Max" [ref=f1e690] [cursor=pointer]:
+                  - /url: /buy-iphone-18-pro-max
+                - text: "|"
+              - listitem [ref=f1e691]:
+                - link "Diwali Lights" [ref=f1e692] [cursor=pointer]:
+                  - /url: /buy-diwali-lights
+                - text: "|"
+              - listitem [ref=f1e693]:
+                - link "Iphone Duo" [ref=f1e694] [cursor=pointer]:
+                  - /url: /buy-iphone-duo
+                - text: "|"
+              - listitem [ref=f1e695]:
+                - link "Pregnancy Test Kit" [ref=f1e696] [cursor=pointer]:
+                  - /url: /buy-pregnancy-test-kit
+                - text: "|"
+              - listitem [ref=f1e697]:
+                - link "Nua Pads" [ref=f1e698] [cursor=pointer]:
+                  - /url: /buy-nua-pads
+                - text: "|"
+              - listitem [ref=f1e699]:
+                - link "Rosemary Water" [ref=f1e700] [cursor=pointer]:
+                  - /url: /buy-rosemary-water
+                - text: "|"
+              - listitem [ref=f1e701]:
+                - link "Crackers" [ref=f1e702] [cursor=pointer]:
+                  - /url: /buy-crackers
+                - text: "|"
+              - listitem [ref=f1e703]:
+                - link "Soan Papdi" [ref=f1e704] [cursor=pointer]:
+                  - /url: /buy-soan-papdi
+                - text: "|"
+              - listitem [ref=f1e705]:
+                - link "Diwali Light" [ref=f1e706] [cursor=pointer]:
+                  - /url: /buy-diwali-light
+                - text: "|"
+              - listitem [ref=f1e707]:
+                - link "Sandwich Maker" [ref=f1e708] [cursor=pointer]:
+                  - /url: /buy-sandwich-maker
+                - text: "|"
+              - listitem [ref=f1e709]:
+                - link "Strawberry" [ref=f1e710] [cursor=pointer]:
+                  - /url: /buy-strawberry
+                - text: "|"
+              - listitem [ref=f1e711]:
+                - link "Leave In Conditioner" [ref=f1e712] [cursor=pointer]:
+                  - /url: /buy-leave-in-conditioner
+                - text: "|"
+              - listitem [ref=f1e713]:
+                - link "Air Purifier" [ref=f1e714] [cursor=pointer]:
+                  - /url: /buy-air-purifier
+                - text: "|"
+              - listitem [ref=f1e715]:
+                - link "Oneplus 13s" [ref=f1e716] [cursor=pointer]:
+                  - /url: /buy-oneplus-13s
+                - text: "|"
+              - listitem [ref=f1e717]:
+                - link "Diwali Gift Hampers" [ref=f1e718] [cursor=pointer]:
+                  - /url: /buy-diwali-gift-hampers
+                - text: "|"
+              - listitem [ref=f1e719]:
+                - link "Sitafal" [ref=f1e720] [cursor=pointer]:
+                  - /url: /buy-sitafal
+                - text: "|"
+              - listitem [ref=f1e721]:
+                - link "Vivo T4x 5g" [ref=f1e722] [cursor=pointer]:
+                  - /url: /buy-vivo-t4x-5g
+                - text: "|"
+              - listitem [ref=f1e723]:
+                - link "Realme P4r 5g" [ref=f1e724] [cursor=pointer]:
+                  - /url: /buy-realme-p4r-5g
+                - text: "|"
+              - listitem [ref=f1e725]:
+                - link "Kabuli Chana" [ref=f1e726] [cursor=pointer]:
+                  - /url: /buy-kabuli-chana
+          - generic [ref=f1e727]:
+            - heading "Events" [level=4] [ref=f1e728]
+            - generic [ref=f1e729]: ":"
+            - list [ref=f1e730]:
+              - listitem [ref=f1e731]:
+                - link "New Year" [ref=f1e732] [cursor=pointer]:
+                  - /url: /event/new-year
+                - text: "|"
+              - listitem [ref=f1e733]:
+                - link "Makar Sankranti" [ref=f1e734] [cursor=pointer]:
+                  - /url: /event/makar-sankranti
+                - text: "|"
+              - listitem [ref=f1e735]:
+                - link "Pongal" [ref=f1e736] [cursor=pointer]:
+                  - /url: /event/pongal
+                - text: "|"
+              - listitem [ref=f1e737]:
+                - link "Republic Day" [ref=f1e738] [cursor=pointer]:
+                  - /url: /event/republic-day
+                - text: "|"
+              - listitem [ref=f1e739]:
+                - link "Valentine's Day" [ref=f1e740] [cursor=pointer]:
+                  - /url: /event/valentines-day
+                - text: "|"
+              - listitem [ref=f1e741]:
+                - link "Eid ul-Fitr" [ref=f1e742] [cursor=pointer]:
+                  - /url: /event/eid-ul-fitr
+                - text: "|"
+              - listitem [ref=f1e743]:
+                - link "Holi" [ref=f1e744] [cursor=pointer]:
+                  - /url: /event/holi
+                - text: "|"
+              - listitem [ref=f1e745]:
+                - link "Akshaya Tritiya" [ref=f1e746] [cursor=pointer]:
+                  - /url: /event/akshaya-tritiya
+                - text: "|"
+              - listitem [ref=f1e747]:
+                - link "Mother's Day" [ref=f1e748] [cursor=pointer]:
+                  - /url: /event/mothers-day
+                - text: "|"
+              - listitem [ref=f1e749]:
+                - link "Father's Day" [ref=f1e750] [cursor=pointer]:
+                  - /url: /event/fathers-day
+                - text: "|"
+              - listitem [ref=f1e751]:
+                - link "Independence Day" [ref=f1e752] [cursor=pointer]:
+                  - /url: /event/independence-day
+                - text: "|"
+              - listitem [ref=f1e753]:
+                - link "Raksha Bandhan" [ref=f1e754] [cursor=pointer]:
+                  - /url: /event/rakshabandhan
+                - text: "|"
+              - listitem [ref=f1e755]:
+                - link "Ganesh Chaturthi" [ref=f1e756] [cursor=pointer]:
+                  - /url: /event/ganesh-chaturthi
+                - text: "|"
+              - listitem [ref=f1e757]:
+                - link "Onam" [ref=f1e758] [cursor=pointer]:
+                  - /url: /event/onam
+                - text: "|"
+              - listitem [ref=f1e759]:
+                - link "Navratri" [ref=f1e760] [cursor=pointer]:
+                  - /url: /event/navratri
+                - text: "|"
+              - listitem [ref=f1e761]:
+                - link "Durga Puja" [ref=f1e762] [cursor=pointer]:
+                  - /url: /event/durga-puja
+                - text: "|"
+              - listitem [ref=f1e763]:
+                - link "Karwa Chauth" [ref=f1e764] [cursor=pointer]:
+                  - /url: /event/karwa-chauth
+                - text: "|"
+              - listitem [ref=f1e765]:
+                - link "Diwali" [ref=f1e766] [cursor=pointer]:
+                  - /url: /event/diwali
+                - text: "|"
+              - listitem [ref=f1e767]:
+                - link "Bhai Dooj" [ref=f1e768] [cursor=pointer]:
+                  - /url: /event/bhai-dooj
+                - text: "|"
+              - listitem [ref=f1e769]:
+                - link "Christmas" [ref=f1e770] [cursor=pointer]:
+                  - /url: /event/christmas
+          - generic [ref=f1e771]:
+            - heading "Brands" [level=4] [ref=f1e772]
+            - generic [ref=f1e773]: ":"
+            - list [ref=f1e774]:
+              - listitem [ref=f1e775]:
+                - link "Yakult" [ref=f1e776] [cursor=pointer]:
+                  - /url: /brand/yakult
+                - text: "|"
+              - listitem [ref=f1e777]:
+                - link "My Muse" [ref=f1e778] [cursor=pointer]:
+                  - /url: /brand/my-muse
+                - text: "|"
+              - listitem [ref=f1e779]:
+                - link "Aashirvaad Atta" [ref=f1e780] [cursor=pointer]:
+                  - /url: /brand/aashirvaad
+                - text: "|"
+              - listitem [ref=f1e781]:
+                - link "Too Yumm" [ref=f1e782] [cursor=pointer]:
+                  - /url: /brand/too-yumm
+                - text: "|"
+              - listitem [ref=f1e783]:
+                - link "Lays" [ref=f1e784] [cursor=pointer]:
+                  - /url: /brand/lays
+                - text: "|"
+              - listitem [ref=f1e785]:
+                - link "Figaro Olive Oil" [ref=f1e786] [cursor=pointer]:
+                  - /url: /brand/figaro
+                - text: "|"
+              - listitem [ref=f1e787]:
+                - link "Nandini Milk" [ref=f1e788] [cursor=pointer]:
+                  - /url: /brand/nandini
+                - text: "|"
+              - listitem [ref=f1e789]:
+                - link "Amul" [ref=f1e790] [cursor=pointer]:
+                  - /url: /brand/amul
+                - text: "|"
+              - listitem [ref=f1e791]:
+                - link "Mother Dairy Near Me" [ref=f1e792] [cursor=pointer]:
+                  - /url: /brand/mother-dairy
+                - text: "|"
+              - listitem [ref=f1e793]:
+                - link "Fortune Oil" [ref=f1e794] [cursor=pointer]:
+                  - /url: /brand/fortune
+                - text: "|"
+              - listitem [ref=f1e795]:
+                - link "Superyou" [ref=f1e796] [cursor=pointer]:
+                  - /url: /brand/superyou
+                - text: "|"
+              - listitem [ref=f1e797]:
+                - link "Durex Condoms" [ref=f1e798] [cursor=pointer]:
+                  - /url: /brand/durex
+                - text: "|"
+              - listitem [ref=f1e799]:
+                - link "Ferns and Petals" [ref=f1e800] [cursor=pointer]:
+                  - /url: /brand/fnp
+          - generic [ref=f1e801]:
+            - heading "Categories" [level=4] [ref=f1e802]
+            - generic [ref=f1e803]: ":"
+            - list [ref=f1e804]:
+              - listitem [ref=f1e805]:
+                - link "Grocery" [ref=f1e806] [cursor=pointer]:
+                  - /url: /cn/fruits-vegetables/fruits-vegetables/cid/64374cfe-d06f-4a01-898e-c07c46462c36/scid/e78a8422-5f20-4e4b-9a9f-22a0e53962e3
+                - text: "|"
+              - listitem [ref=f1e807]:
+                - link "Cigarettes" [ref=f1e808] [cursor=pointer]:
+                  - /url: /cn/paan-corner/cigarettes/cid/cd50825e-baf8-47fe-9abc-ed9556122a9a/scid/5bcbee47-7c83-4279-80f0-7ecc068496df
+                - text: "|"
+              - listitem [ref=f1e809]:
+                - link "Chips" [ref=f1e810] [cursor=pointer]:
+                  - /url: /cn/munchies/chips-crisps/cid/d2c2a144-43cd-43e5-b308-92628fa68596/scid/df4f5100-c02f-4906-83b8-ddb744081a7a
+                - text: "|"
+              - listitem [ref=f1e811]:
+                - link "Curd" [ref=f1e812] [cursor=pointer]:
+                  - /url: /cn/dairy-bread-eggs/yogurts-dahi/cid/4b938e02-7bde-4479-bc0a-2b54cb6bd5f5/scid/4e975d7a-b3f9-4958-99e9-cd96cb7e7b0b
+                - text: "|"
+              - listitem [ref=f1e813]:
+                - link "Hukka flavour" [ref=f1e814] [cursor=pointer]:
+                  - /url: /cn/paan-corner/hookah-needs/cid/cd50825e-baf8-47fe-9abc-ed9556122a9a/scid/30ff2f8f-2a98-43c9-b34b-d1463a6398ce
+                - text: "|"
+              - listitem [ref=f1e815]:
+                - link "Paan shop near me" [ref=f1e816] [cursor=pointer]:
+                  - /url: /cn/paan-corner/cigarettes/cid/cd50825e-baf8-47fe-9abc-ed9556122a9a/scid/5bcbee47-7c83-4279-80f0-7ecc068496df
+                - text: "|"
+              - listitem [ref=f1e817]:
+                - link "Eggs price" [ref=f1e818] [cursor=pointer]:
+                  - /url: /cn/dairy-bread-eggs/eggs/cid/4b938e02-7bde-4479-bc0a-2b54cb6bd5f5/scid/d638f064-e7f3-4161-b692-a3f472c64020
+                - text: "|"
+              - listitem [ref=f1e819]:
+                - link "Cheese slice" [ref=f1e820] [cursor=pointer]:
+                  - /url: /cn/dairy-bread-eggs/cheese/cid/4b938e02-7bde-4479-bc0a-2b54cb6bd5f5/scid/f594b28a-4775-48ac-8840-b9030229ff87
+                - text: "|"
+              - listitem [ref=f1e821]:
+                - link "Fresh fruits" [ref=f1e822] [cursor=pointer]:
+                  - /url: /cn/fruits-vegetables/fresh-fruits/cid/64374cfe-d06f-4a01-898e-c07c46462c36/scid/09e63c15-e5f7-4712-9ff8-513250b79942
+                - text: "|"
+              - listitem [ref=f1e823]:
+                - link "Fresh vegetables" [ref=f1e824] [cursor=pointer]:
+                  - /url: /cn/fruits-vegetables/fresh-vegetables/cid/64374cfe-d06f-4a01-898e-c07c46462c36/scid/b4827798-fcb6-4520-ba5b-0f2bd9bd7208
+                - text: "|"
+              - listitem [ref=f1e825]:
+                - link "Refined oil" [ref=f1e826] [cursor=pointer]:
+                  - /url: /cn/atta-rice-oil-dals/oil/cid/2f7190d0-7c40-458b-b450-9a1006db3d95/scid/2b5e863c-9497-46ae-a7e9-85f6ef7380da
+                - text: "|"
+              - listitem [ref=f1e827]:
+                - link "Butter price" [ref=f1e828] [cursor=pointer]:
+                  - /url: /cn/dairy-bread-eggs/butter/cid/4b938e02-7bde-4479-bc0a-2b54cb6bd5f5/scid/62b2b1eb-cd07-41b2-b567-cc878d2287fc
+                - text: "|"
+              - listitem [ref=f1e829]:
+                - link "Paneer price" [ref=f1e830] [cursor=pointer]:
+                  - /url: /cn/dairy-bread-eggs/paneer-cream/cid/4b938e02-7bde-4479-bc0a-2b54cb6bd5f5/scid/1806412f-190a-46b1-be42-4237a4146eb1
+          - generic [ref=f1e831]:
+            - heading "Shop" [level=4] [ref=f1e832]
+            - generic [ref=f1e833]: ":"
+            - list [ref=f1e834]:
+              - listitem [ref=f1e835]:
+                - link "Electronics" [ref=f1e836] [cursor=pointer]:
+                  - /url: /shop/electronics
+                - text: "|"
+              - listitem [ref=f1e837]:
+                - link "Fresh" [ref=f1e838] [cursor=pointer]:
+                  - /url: /shop/fresh
+                - text: "|"
+              - listitem [ref=f1e839]:
+                - link "Fashion" [ref=f1e840] [cursor=pointer]:
+                  - /url: /shop/fashion
+                - text: "|"
+              - listitem [ref=f1e841]:
+                - link "Beauty" [ref=f1e842] [cursor=pointer]:
+                  - /url: /shop/beauty
+                - text: "|"
+              - listitem [ref=f1e843]:
+                - link "Pharmacy" [ref=f1e844] [cursor=pointer]:
+                  - /url: /shop/pharmacy
+                - text: "|"
+              - listitem [ref=f1e845]:
+                - link "Pooja" [ref=f1e846] [cursor=pointer]:
+                  - /url: /shop/pooja
+        - heading "Categories" [level=3] [ref=f1e847]
+        - list [ref=f1e849]:
+          - listitem [ref=f1e850]:
+            - link [ref=f1e851] [cursor=pointer]:
+              - /url: /category/fruits-vegetables
+              - paragraph [ref=f1e852]: Fruits & Vegetables
+          - listitem [ref=f1e853]:
+            - link [ref=f1e854] [cursor=pointer]:
+              - /url: /category/grocery
+              - paragraph [ref=f1e855]: Grocery
+          - listitem [ref=f1e856]:
+            - link [ref=f1e857] [cursor=pointer]:
+              - /url: /cn/masala-dry-fruits-more/top-picks/cid/0c2ccf87-e32c-4438-9560-8d9488fc73e0/scid/8b44cef2-1bab-407e-aadd-29254e6778fa
+              - paragraph [ref=f1e858]: Masala & Dry Fruits
+          - listitem [ref=f1e859]:
+            - link [ref=f1e860] [cursor=pointer]:
+              - /url: /cn/sweet-cravings/top-picks/cid/adab2f81-7140-4fe9-b8cf-3d809f40e38a/scid/002a4a04-fbc0-4fd9-a259-eb95158f8067
+              - paragraph [ref=f1e861]: Sweet Cravings
+          - listitem [ref=f1e862]:
+            - link [ref=f1e863] [cursor=pointer]:
+              - /url: /cn/frozen-food-ice-creams/top-picks/cid/aae1447d-1403-4a5c-a65f-bcb3afb93b5e/scid/98beb18c-0205-4267-9a30-7a749bec1b63
+              - paragraph [ref=f1e864]: Frozen Food & Ice Creams
+          - listitem [ref=f1e865]:
+            - link [ref=f1e866] [cursor=pointer]:
+              - /url: /cn/packaged-food/baby-food/cid/5736ad99-f589-4d58-a24b-a12222320a37/scid/5eef200f-d318-4dad-90bd-ccc579d165f3
+              - paragraph [ref=f1e867]: Baby Food
+          - listitem [ref=f1e868]:
+            - link [ref=f1e869] [cursor=pointer]:
+              - /url: /category/dairy-bread-eggs
+              - paragraph [ref=f1e870]: Dairy, Bread & Eggs
+          - listitem [ref=f1e871]:
+            - link [ref=f1e872] [cursor=pointer]:
+              - /url: /category/cold-drinks-juices
+              - paragraph [ref=f1e873]: Cold Drinks & Juices
+          - listitem [ref=f1e874]:
+            - link [ref=f1e875] [cursor=pointer]:
+              - /url: /cn/snacks/top-picks/cid/d2c2a144-43cd-43e5-b308-92628fa68596/scid/d648ea7c-18f0-4178-a202-4751811b086b
+              - paragraph [ref=f1e876]: Snacks
+          - listitem [ref=f1e877]:
+            - link [ref=f1e878] [cursor=pointer]:
+              - /url: /category/meats-fish-eggs
+              - paragraph [ref=f1e879]: Meats, Fish & Eggs
+          - listitem [ref=f1e880]:
+            - link [ref=f1e881] [cursor=pointer]:
+              - /url: /cn/breakfast-sauces/top-picks/cid/f804bccc-c565-4879-b6ab-1b964bb1ed41/scid/68922181-4e0e-4a6b-9862-cf1a02ba240e
+              - paragraph [ref=f1e882]: Breakfast & Sauces
+          - listitem [ref=f1e883]:
+            - link [ref=f1e884] [cursor=pointer]:
+              - /url: /cn/tea-coffee-more/top-picks/cid/d7e98d87-6850-4cf9-a37c-e4fa34ae302c/scid/e6763c2d-0bf3-4332-82e4-0c8df1c94cad
+              - paragraph [ref=f1e885]: Tea, Coffee & More
+          - listitem [ref=f1e886]:
+            - link [ref=f1e887] [cursor=pointer]:
+              - /url: /category/biscuits
+              - paragraph [ref=f1e888]: Biscuits
+          - listitem [ref=f1e889]:
+            - link [ref=f1e890] [cursor=pointer]:
+              - /url: /cn/makeup-beauty/top-picks/cid/2e5eae34-1666-4ddc-8903-76e6547f72e4/scid/e64390a2-eaaa-4f23-b1a6-422df5e2af60
+              - paragraph [ref=f1e891]: Makeup & Beauty
+          - listitem [ref=f1e892]:
+            - link [ref=f1e893] [cursor=pointer]:
+              - /url: /cn/bath-body/shampoo-conditioner/cid/26e64367-19ad-4f80-a763-42599d4215ee/scid/cbc00f48-d856-4900-ad3e-859f332f199b
+              - paragraph [ref=f1e894]: Bath & Body
+          - listitem [ref=f1e895]:
+            - link [ref=f1e896] [cursor=pointer]:
+              - /url: /cn/cleaning-essentials/liquid-detergents-additives/cid/1a7e46a8-e627-450f-8960-490b550eeee6/scid/dfb37880-b40f-4783-9502-a56e12edbabc
+              - paragraph [ref=f1e897]: Cleaning Essentials
+          - listitem [ref=f1e898]:
+            - link [ref=f1e899] [cursor=pointer]:
+              - /url: /cn/home-needs/top-picks/cid/ac7b3ee1-98cb-48b8-8c62-27f47b4185a2/scid/e23f3966-4135-4aa2-88ca-0baa7dce1e68
+              - paragraph [ref=f1e900]: Home Needs
+          - listitem [ref=f1e901]:
+            - link [ref=f1e902] [cursor=pointer]:
+              - /url: /cn/electricals-accessories/top-picks/cid/966dc8a0-8f21-420e-a897-8dd70b4228f6/scid/7734eb25-787d-4929-ab87-60d48b1391cb
+              - paragraph [ref=f1e903]: Electricals & Accessories
+          - listitem [ref=f1e904]:
+            - link [ref=f1e905] [cursor=pointer]:
+              - /url: /cn/hygiene-grooming/feminine-hygiene/cid/875671b0-ec18-42c7-9749-c2cf165509fa/scid/1774e2ec-d3e9-4387-bf8b-661bacf44f1b
+              - paragraph [ref=f1e906]: Hygiene & Grooming
+          - listitem [ref=f1e907]:
+            - link [ref=f1e908] [cursor=pointer]:
+              - /url: /cn/health-baby-care/sexual-wellness/cid/46853481-25d4-4126-947b-c6d96f0669f6/scid/95c866f4-0647-4368-9bb4-88ca0ff66ab0
+              - paragraph [ref=f1e909]: Health & Baby Care
+          - listitem [ref=f1e910]:
+            - link [ref=f1e911] [cursor=pointer]:
+              - /url: /cn/homegrown-brands/tea-coffee/cid/2223e3e6-334d-4aa8-8e22-dcf577faa933/scid/353b3339-3f85-416d-b662-9c42685c96ce
+              - paragraph [ref=f1e912]: Homegrown Brands
+          - listitem [ref=f1e913]:
+            - link [ref=f1e914] [cursor=pointer]:
+              - /url: /cn/paan-corner/cigarettes/cid/cd50825e-baf8-47fe-9abc-ed9556122a9a/scid/5bcbee47-7c83-4279-80f0-7ecc068496df
+              - paragraph [ref=f1e915]: Paan Corner
+      - generic [ref=f1e917]:
+        - heading "Cities" [level=3] [ref=f1e918]
+        - list [ref=f1e919]:
+          - listitem [ref=f1e920]:
+            - link "Agra" [ref=f1e921] [cursor=pointer]:
+              - /url: /delivery-in-agra
+            - text: "|"
+          - listitem [ref=f1e922]:
+            - link "Ahmedabad" [ref=f1e923] [cursor=pointer]:
+              - /url: /delivery-in-ahmedabad
+            - text: "|"
+          - listitem [ref=f1e924]:
+            - link "Ambala" [ref=f1e925] [cursor=pointer]:
+              - /url: /delivery-in-ambala
+            - text: "|"
+          - listitem [ref=f1e926]:
+            - link "Amritsar" [ref=f1e927] [cursor=pointer]:
+              - /url: /delivery-in-amritsar
+            - text: "|"
+          - listitem [ref=f1e928]:
+            - link "Bareilly" [ref=f1e929] [cursor=pointer]:
+              - /url: /delivery-in-bareilly
+            - text: "|"
+          - listitem [ref=f1e930]:
+            - link "Belgavi" [ref=f1e931] [cursor=pointer]:
+              - /url: /delivery-in-belgavi
+            - text: "|"
+          - listitem [ref=f1e932]:
+            - link "Bengaluru" [ref=f1e933] [cursor=pointer]:
+              - /url: /delivery-in-bengaluru
+            - text: "|"
+          - listitem [ref=f1e934]:
+            - link "Bhiwadi" [ref=f1e935] [cursor=pointer]:
+              - /url: /delivery-in-bhiwadi
+            - text: "|"
+          - listitem [ref=f1e936]:
+            - link "Chandigarh" [ref=f1e937] [cursor=pointer]:
+              - /url: /delivery-in-chandigarh
+            - text: "|"
+          - listitem [ref=f1e938]:
+            - link "Chatrapati Sambhaji Nagar" [ref=f1e939] [cursor=pointer]:
+              - /url: /delivery-in-chatrapati-sambhaji-nagar
+            - text: "|"
+          - listitem [ref=f1e940]:
+            - link "Chennai" [ref=f1e941] [cursor=pointer]:
+              - /url: /delivery-in-chennai
+            - text: "|"
+          - listitem [ref=f1e942]:
+            - link "Coimbatore" [ref=f1e943] [cursor=pointer]:
+              - /url: /delivery-in-coimbatore
+            - text: "|"
+          - listitem [ref=f1e944]:
+            - link "Davanagere" [ref=f1e945] [cursor=pointer]:
+              - /url: /delivery-in-davanagere
+            - text: "|"
+          - listitem [ref=f1e946]:
+            - link "Dehradun" [ref=f1e947] [cursor=pointer]:
+              - /url: /delivery-in-dehradun
+            - text: "|"
+          - listitem [ref=f1e948]:
+            - link "Delhi" [ref=f1e949] [cursor=pointer]:
+              - /url: /delivery-in-delhi
+            - text: "|"
+          - listitem [ref=f1e950]:
+            - link "Faridabad" [ref=f1e951] [cursor=pointer]:
+              - /url: /delivery-in-faridabad
+            - text: "|"
+          - listitem [ref=f1e952]:
+            - link "Ghaziabad" [ref=f1e953] [cursor=pointer]:
+              - /url: /delivery-in-ghaziabad
+            - text: "|"
+          - listitem [ref=f1e954]:
+            - link "Gorakhpur" [ref=f1e955] [cursor=pointer]:
+              - /url: /delivery-in-gorakhpur
+            - text: "|"
+          - listitem [ref=f1e956]:
+            - link "Guntur" [ref=f1e957] [cursor=pointer]:
+              - /url: /delivery-in-guntur
+            - text: "|"
+          - listitem [ref=f1e958]:
+            - link "Gurugram" [ref=f1e959] [cursor=pointer]:
+              - /url: /delivery-in-gurugram
+            - text: "|"
+          - listitem [ref=f1e960]:
+            - link "Hapur" [ref=f1e961] [cursor=pointer]:
+              - /url: /delivery-in-hapur
+            - text: "|"
+          - listitem [ref=f1e962]:
+            - link "Haridwar" [ref=f1e963] [cursor=pointer]:
+              - /url: /delivery-in-haridwar
+            - text: "|"
+          - listitem [ref=f1e964]:
+            - link "Hisar" [ref=f1e965] [cursor=pointer]:
+              - /url: /delivery-in-hisar
+            - text: "|"
+          - listitem [ref=f1e966]:
+            - link "Hosur" [ref=f1e967] [cursor=pointer]:
+              - /url: /delivery-in-hosur
+            - text: "|"
+          - listitem [ref=f1e968]:
+            - link "Hubballi" [ref=f1e969] [cursor=pointer]:
+              - /url: /delivery-in-hubballi
+            - text: "|"
+          - listitem [ref=f1e970]:
+            - link "Hyderabad" [ref=f1e971] [cursor=pointer]:
+              - /url: /delivery-in-hyderabad
+            - text: "|"
+          - listitem [ref=f1e972]:
+            - link "Indore" [ref=f1e973] [cursor=pointer]:
+              - /url: /delivery-in-indore
+            - text: "|"
+          - listitem [ref=f1e974]:
+            - link "Jaipur" [ref=f1e975] [cursor=pointer]:
+              - /url: /delivery-in-jaipur
+            - text: "|"
+          - listitem [ref=f1e976]:
+            - link "Jalandhar" [ref=f1e977] [cursor=pointer]:
+              - /url: /delivery-in-jalandhar
+            - text: "|"
+          - listitem [ref=f1e978]:
+            - link "Kanpur" [ref=f1e979] [cursor=pointer]:
+              - /url: /delivery-in-kanpur
+            - text: "|"
+          - listitem [ref=f1e980]:
+            - link "Karimnagar" [ref=f1e981] [cursor=pointer]:
+              - /url: /delivery-in-karimnagar
+            - text: "|"
+          - listitem [ref=f1e982]:
+            - link "Karnal" [ref=f1e983] [cursor=pointer]:
+              - /url: /delivery-in-karnal
+            - text: "|"
+          - listitem [ref=f1e984]:
+            - link "Kochi" [ref=f1e985] [cursor=pointer]:
+              - /url: /delivery-in-kochi
+            - text: "|"
+          - listitem [ref=f1e986]:
+            - link "Kolkata" [ref=f1e987] [cursor=pointer]:
+              - /url: /delivery-in-kolkata
+            - text: "|"
+          - listitem [ref=f1e988]:
+            - link "Kota" [ref=f1e989] [cursor=pointer]:
+              - /url: /delivery-in-kota
+            - text: "|"
+          - listitem [ref=f1e990]:
+            - link "Kurukshetra" [ref=f1e991] [cursor=pointer]:
+              - /url: /delivery-in-kurukshetra
+            - text: "|"
+          - listitem [ref=f1e992]:
+            - link "Lucknow" [ref=f1e993] [cursor=pointer]:
+              - /url: /delivery-in-lucknow
+            - text: "|"
+          - listitem [ref=f1e994]:
+            - link "Ludhiana" [ref=f1e995] [cursor=pointer]:
+              - /url: /delivery-in-ludhiana
+            - text: "|"
+          - listitem [ref=f1e996]:
+            - link "Madurai" [ref=f1e997] [cursor=pointer]:
+              - /url: /delivery-in-madurai
+            - text: "|"
+          - listitem [ref=f1e998]:
+            - link "Meerut" [ref=f1e999] [cursor=pointer]:
+              - /url: /delivery-in-meerut
+            - text: "|"
+          - listitem [ref=f1e1000]:
+            - link "Mehsana" [ref=f1e1001] [cursor=pointer]:
+              - /url: /delivery-in-mehsana
+            - text: "|"
+          - listitem [ref=f1e1002]:
+            - link "Mumbai" [ref=f1e1003] [cursor=pointer]:
+              - /url: /delivery-in-mumbai
+            - text: "|"
+          - listitem [ref=f1e1004]:
+            - link "Mysuru" [ref=f1e1005] [cursor=pointer]:
+              - /url: /delivery-in-mysuru
+            - text: "|"
+          - listitem [ref=f1e1006]:
+            - link "Nagpur" [ref=f1e1007] [cursor=pointer]:
+              - /url: /delivery-in-nagpur
+            - text: "|"
+          - listitem [ref=f1e1008]:
+            - link "Nashik" [ref=f1e1009] [cursor=pointer]:
+              - /url: /delivery-in-nashik
+            - text: "|"
+          - listitem [ref=f1e1010]:
+            - link "Noida" [ref=f1e1011] [cursor=pointer]:
+              - /url: /delivery-in-noida
+            - text: "|"
+          - listitem [ref=f1e1012]:
+            - link "Palakkad" [ref=f1e1013] [cursor=pointer]:
+              - /url: /delivery-in-palakkad
+            - text: "|"
+          - listitem [ref=f1e1014]:
+            - link "Panchkula" [ref=f1e1015] [cursor=pointer]:
+              - /url: /delivery-in-panchkula
+            - text: "|"
+          - listitem [ref=f1e1016]:
+            - link "Panipat" [ref=f1e1017] [cursor=pointer]:
+              - /url: /delivery-in-panipat
+            - text: "|"
+          - listitem [ref=f1e1018]:
+            - link "Patiala" [ref=f1e1019] [cursor=pointer]:
+              - /url: /delivery-in-patiala
+            - text: "|"
+          - listitem [ref=f1e1020]:
+            - link "Prayagraj" [ref=f1e1021] [cursor=pointer]:
+              - /url: /delivery-in-prayagraj
+            - text: "|"
+          - listitem [ref=f1e1022]:
+            - link "Puducherry" [ref=f1e1023] [cursor=pointer]:
+              - /url: /delivery-in-puducherry
+            - text: "|"
+          - listitem [ref=f1e1024]:
+            - link "Pune" [ref=f1e1025] [cursor=pointer]:
+              - /url: /delivery-in-pune
+            - text: "|"
+          - listitem [ref=f1e1026]:
+            - link "Rajkot" [ref=f1e1027] [cursor=pointer]:
+              - /url: /delivery-in-rajkot
+            - text: "|"
+          - listitem [ref=f1e1028]:
+            - link "Rewari" [ref=f1e1029] [cursor=pointer]:
+              - /url: /delivery-in-rewari
+            - text: "|"
+          - listitem [ref=f1e1030]:
+            - link "Saharanpur" [ref=f1e1031] [cursor=pointer]:
+              - /url: /delivery-in-saharanpur
+            - text: "|"
+          - listitem [ref=f1e1032]:
+            - link "SAS Nagar" [ref=f1e1033] [cursor=pointer]:
+              - /url: /delivery-in-sas-nagar
+            - text: "|"
+          - listitem [ref=f1e1034]:
+            - link "Sonipat" [ref=f1e1035] [cursor=pointer]:
+              - /url: /delivery-in-sonipat
+            - text: "|"
+          - listitem [ref=f1e1036]:
+            - link "Surat" [ref=f1e1037] [cursor=pointer]:
+              - /url: /delivery-in-surat
+            - text: "|"
+          - listitem [ref=f1e1038]:
+            - link "Tumkuru" [ref=f1e1039] [cursor=pointer]:
+              - /url: /delivery-in-tumkuru
+            - text: "|"
+          - listitem [ref=f1e1040]:
+            - link "Udaipur" [ref=f1e1041] [cursor=pointer]:
+              - /url: /delivery-in-udaipur
+            - text: "|"
+          - listitem [ref=f1e1042]:
+            - link "Vadodara" [ref=f1e1043] [cursor=pointer]:
+              - /url: /delivery-in-vadodara
+            - text: "|"
+          - listitem [ref=f1e1044]:
+            - link "Valsad" [ref=f1e1045] [cursor=pointer]:
+              - /url: /delivery-in-valsad
+            - text: "|"
+          - listitem [ref=f1e1046]:
+            - link "Varanasi" [ref=f1e1047] [cursor=pointer]:
+              - /url: /delivery-in-varanasi
+            - text: "|"
+          - listitem [ref=f1e1048]:
+            - link "Vellore" [ref=f1e1049] [cursor=pointer]:
+              - /url: /delivery-in-vellore
+            - text: "|"
+          - listitem [ref=f1e1050]:
+            - link "Vijayawada" [ref=f1e1051] [cursor=pointer]:
+              - /url: /delivery-in-vijayawada
+            - text: "|"
+          - listitem [ref=f1e1052]:
+            - link "Warangal" [ref=f1e1053] [cursor=pointer]:
+              - /url: /delivery-in-warangal
+      - generic [ref=f1e1055]:
+        - generic [ref=f1e1056]:
+          - generic [ref=f1e1057]:
+            - link "instagram" [ref=f1e1058] [cursor=pointer]:
+              - /url: https://www.instagram.com/zeptonow/
+            - link "twitter" [ref=f1e1059] [cursor=pointer]:
+              - /url: https://x.com/ZeptoNow
+            - link "facebook" [ref=f1e1060] [cursor=pointer]:
+              - /url: https://www.facebook.com/Zeptonow/
+            - link "linkedin" [ref=f1e1061] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/zeptonow/
+          - paragraph [ref=f1e1062]: © Zepto Marketplace Private Limited
+          - paragraph [ref=f1e1063]: "fssai lic no : 11224999000872"
+        - generic [ref=f1e1064]:
+          - generic [ref=f1e1065]:
+            - link [ref=f1e1066] [cursor=pointer]:
+              - /url: /
+              - paragraph [ref=f1e1067]: Home
+            - link [ref=f1e1068] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/del-areas
+              - paragraph [ref=f1e1069]: Delivery Areas
+            - link [ref=f1e1070] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/careers
+              - paragraph [ref=f1e1071]: Careers
+            - link [ref=f1e1072] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/customer-support
+              - paragraph [ref=f1e1073]: Customer Support
+            - link [ref=f1e1074] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/press
+              - paragraph [ref=f1e1075]: Press
+            - link [ref=f1e1076] [cursor=pointer]:
+              - /url: https://www.zepto.com/blog
+              - paragraph [ref=f1e1077]: Tech Blog
+            - link [ref=f1e1078] [cursor=pointer]:
+              - /url: /pip/Explore%20All%20Recipes/100000315
+              - paragraph [ref=f1e1079]: Recipes
+            - link [ref=f1e1080] [cursor=pointer]:
+              - /url: https://www.zepto.com/bestsellers
+              - paragraph [ref=f1e1081]: Bestsellers
+          - generic [ref=f1e1082]:
+            - link [ref=f1e1083] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/privacy-policy
+              - paragraph [ref=f1e1084]: Privacy Policy
+            - link [ref=f1e1085] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/terms-of-service
+              - paragraph [ref=f1e1086]: Terms of Use
+            - link [ref=f1e1087] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/responsible-disclosure-policy
+              - paragraph [ref=f1e1088]: Responsible Disclosure Policy
+            - link [ref=f1e1089] [cursor=pointer]:
+              - /url: https://brands.zepto.co.in
+              - paragraph [ref=f1e1090]: Sell on Zepto
+            - link [ref=f1e1091] [cursor=pointer]:
+              - /url: https://www.zepto.com/s/delivery-partners
+              - paragraph [ref=f1e1092]: Deliver with Zepto
+            - link [ref=f1e1093] [cursor=pointer]:
+              - /url: https://franchise.zepto.co.in/growth-partner
+              - paragraph [ref=f1e1094]: Franchise with Zepto
+            - link [ref=f1e1095] [cursor=pointer]:
+              - /url: https://investors.zepto.com
+              - paragraph [ref=f1e1096]: Investor Relations
+        - generic [ref=f1e1097]:
+          - paragraph [ref=f1e1098]: Download App
+          - generic [ref=f1e1099]:
+            - button [ref=f1e1100] [cursor=pointer]:
+              - paragraph [ref=f1e1101]: Get it on play store
+            - button [ref=f1e1102] [cursor=pointer]:
+              - paragraph [ref=f1e1103]: Get it on app store
+```
+
+# Test source
+
+```ts
+  1  | import {chromium,expect,test}from"@playwright/test"
+  2  | 
+  3  | 
+  4  | test ("playwright test",async({page})=>{
+  5  | 
+  6  |  // page.getbyrlole idhu vandhu click pannu modu use pannuradhu (exact eduku use pannuradhu na api mari nariya irukum so adhula extact ha irudkadha use pannuradhu)
+  7  | 
+  8  |     // await page.goto("https://www.google.com/")
+  9  | 
+  10 |     // const gmail_link = page.getByRole("link", { name: "Gmail" });
+  11 |     // await gmail_link.click();
+  12 |     // await page.waitForTimeout(10000)
+  13 |     //  await page.goto("https://playwright.dev/")
+  14 | 
+  15 | 
+  16 |     // const API_Link = page.getByText("API", { exact: true })
+  17 | 
+  18 |     // await API_Link.click()
+  19 | 
+  20 |     // await page.waitForTimeout(10000)
+  21 | 
+  22 |     //page.getBYLabel label mudirapa id vandha use pannum then input la arialabel irudha use pannum
+  23 | 
+  24 |     // await page.goto("https://www.wikipedia.org");
+  25 | 
+  26 |     // const search_textbox = page.getByLabel("Search Wikipedia");
+  27 | 
+  28 |     // await search_textbox.fill("Playwright");
+  29 | 
+  30 |     // await page.waitForTimeout(10000)
+  31 | 
+  32 | //  await page.goto("https://www.wikipedia.org")
+  33 | 
+  34 | //     const search_textbox = page.getByLabel("Search Wikipedia");
+  35 | 
+  36 | //     await search_textbox.fill("Playwright");
+  37 | 
+  38 | //     await page.waitForTimeout(10000)
+  39 | 
+  40 | // page.getByPlaceholder idhu vandhu palceholder irudha use pannum
+  41 | 
+  42 | 
+  43 | 
+  44 |     // await page.goto("https://www.amazon.in/")
+  45 | 
+  46 |     // const Search_Textbox = page.getByPlaceholder("Search Amazon");
+  47 | 
+  48 |     // await Search_Textbox.fill("mouse for laptop")
+  49 | 
+  50 |     // await page.waitForTimeout(10000)
+  51 | 
+  52 | 
+  53 | await page.goto("https://www.zepto.com/");
+  54 | 
+  55 |     const img = page.getByText("Fruits & Vegetables", { exact: true });
+  56 | 
+> 57 |     await img.waitFor({ state: "visible" });
+     |               ^ Error: locator.waitFor: Error: strict mode violation: getByText('Fruits & Vegetables', { exact: true }) resolved to 2 elements:
+  58 | 
+  59 |     await img.click();
+  60 | 
+  61 |     await page.waitForTimeout(10000);
+  62 |     
+  63 | })
+```
