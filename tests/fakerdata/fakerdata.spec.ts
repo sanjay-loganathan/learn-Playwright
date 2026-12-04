@@ -12,11 +12,9 @@ test("Faker data", async ({ page }) => {
     // Generate random password
     const password = fakerEN_IN.internet.password();
 
-    await page.getByRole("textbox", { name: "Email address or mobile number" })
-        .fill(email);
+    await page.locator("#email").fill(email);
 
-    await page.getByRole("textbox", { name: "Password" })
-        .fill(password);
+    await page.locator("#pass").fill(password);
 
     await page.waitForTimeout(5000);
 
